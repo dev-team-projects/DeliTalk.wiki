@@ -18,7 +18,7 @@
    <li><a href="">Zustand</a></li>
    <li><a href="">TanStack Query</a></li>
    <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Sass(Scss)-Library-Document">Sass(Scss)</a></li>
-   <li><a href="">Tailwind CSS</a></li>
+   <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Tailwind-CSS-Library-Document">Tailwind CSS</a></li>
   </ul>
  </li>
  <li>
