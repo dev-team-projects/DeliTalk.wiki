@@ -1,7 +1,10 @@
-<a href="https://github.com/dev-team-projects/team-project-base/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C">혜영님 라이브러리(통합 후 삭제 예정)</a>
-<a href="https://github.com/dev-team-projects/team-project-base/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91-%EC%A0%84-%EB%AC%B8%EC%84%9C%E2%80%90yoonseo0832">윤서님 라이브러리(통합 후 삭제 예정)</a>
-
 <h1><a href="">🗂 Porject Docs</a></h1>
+
+<h1>📋 Meeting Minutes</h1>
+<ul>
+ <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250702-%ED%9A%8C%EC%9D%98%EB%A1%9D">250702 회의록</a></li>
+</ul>
+<hr>
 <h1>📚 Library & Framework</h1>
 <ul>
  <li>
