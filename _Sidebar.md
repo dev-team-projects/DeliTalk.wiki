@@ -18,7 +18,7 @@
    <li>
     <a href="https://github.com/dev-team-projects/team-project-base/wiki/State-Management-Document">State Management Document</a>
     <ul>
-     <li><a href="">Zustand</a></li>
+     <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Zustand-Library-Document">Zustand</a></li>
      <li><a href="">TanStack Query</a></li>
     </ul>
    </li>
