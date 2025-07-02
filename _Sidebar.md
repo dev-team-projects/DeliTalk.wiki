@@ -2,7 +2,7 @@
 
 <h1>📋 Meeting Minutes</h1>
 <ul>
- <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250702-%ED%9A%8C%EC%9D%98%EB%A1%9D">250702 회의록</a></li>
+ <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250702-%ED%9A%8C%EC%9D%98%EB%A1%9D">250702</a></li>
 </ul>
 <hr>
 <h1>📚 Library & Framework</h1>
