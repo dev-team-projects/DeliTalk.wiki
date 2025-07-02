@@ -2,7 +2,7 @@
 <a href="https://github.com/dev-team-projects/team-project-base/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91-%EC%A0%84-%EB%AC%B8%EC%84%9C%E2%80%90yoonseo0832">윤서님 라이브러리(통합 후 삭제 예정)</a>
 
 <h1><a href="">🗂 Porject Docs</a></h1>
-<h1>📚 Library</h1>
+<h1>📚 Library & Framework</h1>
 <ul>
  <li>
   ⚙ Build Tool
