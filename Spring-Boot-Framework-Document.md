@@ -2,7 +2,7 @@
 
 ---
 
-# SPring Boot
+# Spring Boot
 
 - 의존성 관리가 편리하고 RESTful API 구현에 최적화되어 있어, 백엔드 개발의 생산성과 효율을 높일 수 있기 때문입니다.
 
