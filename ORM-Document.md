@@ -1,3 +1,7 @@
+> 작성자 : 임성준
+
+---
+
 # ORM (Object Relational Mapping)
 
 - Object Relational Mapping의 약자입니다.
