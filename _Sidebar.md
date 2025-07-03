@@ -35,7 +35,7 @@
    <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Spring-Security-Document">Spring Security</a></li>
    <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/JPA,-Spring-Data-JPA-Document">JPA, Spring Data JPA</a></li>
    <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/ORM-Document">ORM</a></li>
-   <li><a href="">Validation, Exception Handler</a></li>
+   <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Validation-Library-Document">Validation</a></li>
   </ul>
  </li>
 </ul>
