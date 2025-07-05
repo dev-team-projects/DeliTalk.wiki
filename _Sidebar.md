@@ -7,7 +7,7 @@
 <hr>
 <h1>📃 Project Documents</h1>
 <ul>
- <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Functional-Specification">Functional-Specification</a></li>
+ <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Functional-Definition">Functional-Definition</a></li>
 </ul>
 <hr>
 <h1>📚 Library & Framework</h1>
