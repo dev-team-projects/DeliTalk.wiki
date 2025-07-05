@@ -5,7 +5,7 @@
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250702-%ED%9A%8C%EC%9D%98%EB%A1%9D">250702</a></li>
 </ul>
 <hr>
-<h1>Project Documents</h1>
+<h1>📃 Project Documents</h1>
 <ul>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Functional-Specification">Functional-Specification</a></li>
 </ul>
