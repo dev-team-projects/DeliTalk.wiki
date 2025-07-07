@@ -9,6 +9,8 @@
 <ul>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Functional-Definition">Functional Definition</a></li>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/determine-the-payment-API">Search And Determined Payment-API</a></li>
+Real‐time Notifications Chat Library
+ <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Functional-Definition">Functional Definition</a></li>
 </ul>
 <hr>
 <h1>📚 Library & Framework</h1>
