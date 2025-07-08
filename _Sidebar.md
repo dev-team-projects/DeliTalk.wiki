@@ -1,5 +1,3 @@
-> 작성자 : 정혜영
-
 <h1><a href="">🗂 Porject Docs</a></h1>
 
 <h1>📋 Meeting Minutes</h1>
