@@ -1,4 +1,4 @@
-> 작성자 : 정혜영> 작성자 : [정혜영](https://github.com/vocoxo9)
+> 작성자 : [정혜영](https://github.com/vocoxo9)
 ## 실시간 알림/채팅 구현 방식
 
 ### 🚀 WebSocket
