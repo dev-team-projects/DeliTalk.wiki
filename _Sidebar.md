@@ -11,7 +11,9 @@
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/determine-the-payment-API">Search And Determined Payment-API</a></li>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Real%E2%80%90time-Notifications-Chat-Library">Real‐time Notifications/Chat Library</a></li>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Issue-Template">Issue Template</a></li>
+ <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Git-Commit-Message&Branch-Naming-Convention">Github commit message & branch naming convention</a></li>
 </ul>
+
 <hr>
 <h1>📚 Library & Framework</h1>
 <ul>
