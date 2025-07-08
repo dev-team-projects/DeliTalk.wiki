@@ -1,4 +1,4 @@
-> 작성자 : 정혜영
+> 작성자 : [정혜영](https://github.com/vocoxo9)
 
 # ⚡ Issue TEMPLATE
 
