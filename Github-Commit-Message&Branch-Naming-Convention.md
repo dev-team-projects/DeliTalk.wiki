@@ -53,7 +53,7 @@ issue tracker 유형은 다음 중 하나를 사용합니다.
 
 <br>
 
-# 🌵 branch name convention
+# 🌵 branch naming convention
 > 안정성과 버전 관리 및 체계적인 운영이 가능하게끔 하기 위하여, 브랜치 전략은 `Git Flow`를 따릅니다.  
 [Git Flow 참고 문서](https://techblog.woowahan.com/2553/)
 
