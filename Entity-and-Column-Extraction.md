@@ -1,7 +1,9 @@
-## 1. 회원 (users)
+# 📦 엔티티와 컬럼명 추출
+
+## 🗂️ 1. 회원 (users)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | MEM_SQ | INT | PK, AUTO_INCREMENT | 회원 고유 식별자 |
 | MEM_EMAIL | VARCHAR(250) | NOT NULL, UNIQUE | 회원 이메일 |
 | MEM_PWD | VARCHAR(300) | NOT NULL | 회원 비밀번호 (암호화하여 저장) |
@@ -14,10 +16,10 @@
 | MEM_UPDATED_AT | DATETIME |  | 정보 수정 날짜 |
 | MEM_INACTIVE_AT | DATETIME |  | 비활성화 날짜 |
 
-## 2. 음식점 (restaurants)
+## 🗂️ 2. 음식점 (restaurants)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | REST_SQ | INT | PK, AUTO_INCREMENT | 음식점 식별자 |
 | REST_NAME | VARCHAR(100) | NOT NULL | 음식점 이름 |
 | REST_ADDR | VARCHAR(255) | NOT NULL | 주소 |
@@ -27,10 +29,10 @@
 | REST_CREATED_AT | DATETIME |  | 등록 날짜 |
 | REST_UPDATED_AT | DATETIME |  | 정보 수정 날짜 |
 
-## 3. 메뉴 (menus)
+## 🗂️ 3. 메뉴 (menus)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | MNU_SQ | INT | PK, AUTO_INCREMENT | 메뉴 식별자 |
 | REST_NO | INT | FK, NOT NULL | 음식점 식별자 |
 | MNU_NAME | VARCHAR(100) | NOT NULL | 메뉴 이름 |
@@ -40,10 +42,10 @@
 | MNU_CREATED_AT | DATETIME |  | 등록 날짜 |
 | MNU_UPDATED_AT | DATETIME |  | 수정 날짜 |
 
-## 4. 주문 (orders)
+## 🗂️ 4. 주문 (orders)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | ORD_SQ | INT | PK, AUTO_INCREMENT | 주문 식별자 |
 | MEM_NO | INT | FK, NOT NULL | 주문한 회원 식별자 |
 | REST_NO | INT | FK, NOT NULL | 주문한 음식점 식별자 |
@@ -52,29 +54,29 @@
 | ORD_ORDER_STATUS | VARCHAR(50) | NOT NULL | 주문 상태 |
 | ORD_CREATED_AT | DATETIME |  | 주문 날짜 |
 
-## 5. 주문 상세 (order_items)
+## 🗂️ 5. 주문 상세 (order_items)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | ORD_IT_SQ | INT | PK, AUTO_INCREMENT | 주문 상세 식별자 |
 | ORD_NO | INT | FK, NOT NULL | 주문 식별자 |
 | MNU_NO | INT | FK, NOT NULL | 메뉴 식별자 |
 | ORD_IT_AMOUNT | INT | NOT NULL | 수량 |
 
-## 6. 채팅방 (chat_rooms)
+## 🗂️ 6. 채팅방 (chat_rooms)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | CTR_SQ | INT | PK, AUTO_INCREMENT | 채팅방 식별자 |
 | MEM_NO | INT | FK, NOT NULL | 주문자 식별자 |
 | REST_NO | INT | FK, NOT NULL | 음식점 식별자 |
 | CTR_IS_ACTIVE | BOOLEAN | DEFAULT TRUE | 채팅방 활성화 상태 |
 | CTR_CREATED_AT | DATETIME |  | 채팅방 생성 날짜 |
 
-## 7. 채팅 메시지 (chat_messages)
+## 🗂️ 7. 채팅 메시지 (chat_messages)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | CTM_SQ | INT | PK, AUTO_INCREMENT | 메시지 식별자 |
 | CTR_NO | INT | FK, NOT NULL | 채팅방 식별자 |
 | CTM_SENDER_ID | INT | NOT NULL | 발신자 식별자 |
@@ -82,20 +84,20 @@
 | CTM_MESSAGE_CONT | VARCHAR(1000) | NOT NULL | 메시지 내용 |
 | CTM_SENT_AT | DATETIME |  | 메시지 전송 날짜 |
 
-## 8. 관리자 (administrators)
+## 🗂️ 8. 관리자 (administrators)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | ADM_SQ | INT | PK, AUTO_INCREMENT | 관리자 식별자 |
 | ADM_EMAIL | VARCHAR(255) | NOT NULL, UNIQUE | 관리자 이메일 |
 | ADM_PWD | VARCHAR(255) | NOT NULL | 관리자 비밀번호 (암호화) |
 | ADM_NAME | VARCHAR(50) |  | 관리자 이름 |
 | ADM_CREATED_AT | DATETIME |  | 등록 날짜 |
 
-## 9. 블랙리스트 (blacklists)
+## 🗂️ 9. 블랙리스트 (blacklists)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
-| --- | --- | --- | --- |
+|--------|--------------|-------------|------|
 | BLK_SQ | INT | PK, AUTO_INCREMENT | 블랙리스트 식별자 |
 | MEM_NO | INT | FK | 블랙리스트에 등록된 회원 식별자 |
 | REST_NO | INT | FK | 블랙리스트에 등록된 음식점 식별자 |
