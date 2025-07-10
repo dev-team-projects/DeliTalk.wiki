@@ -31,18 +31,18 @@
 | Orders         | ORD    |
 | OrderItems     | ORD_IT    |
 | ChatRooms      | CTR    |
-| ChatMessages   | CHM    |
+| ChatMessages   | CTM    |
 | Administrators | ADM    |
 | Blacklists     | BLK    |
 
 #### 📝 예시
 - `users` 테이블:  
-  - `MEM_EMAIL`, `MEM_PASSWORD`, `MEM_NICKNAME`
+  - `MEM_EMAIL`, `MEM_PWD`, `MEM_NICK`
 - `restaurants` 테이블:  
-  - `REST_NAME`, `REST_ADDRESS`
+  - `REST_NAME`, `REST_ADDR`
 - `orders` 테이블:  
   - `ORD_TOTAL_PRICE`, `ORD_PAYMENT_STATUS`
-
+> 컬럼명 테이블명 약자 _ 의미도 길면 약자로
 ---
 
 ### 3. 제약조건명 (Constraint Names)
