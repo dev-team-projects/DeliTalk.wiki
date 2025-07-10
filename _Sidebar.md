@@ -12,6 +12,8 @@
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Real%E2%80%90time-Notification&Chat-Library">Real‐time Notification&Chat Library</a></li>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Issue-Template">Issue Template</a></li>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Github-Commit-Message&Branch-Naming-Convention">Github Commit Message&Branch Naming Convention</a></li>
+<li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Entity-and-Column-Extraction">Entity and Column Extraction</a></li>
+<li><a href="https://github.com/dev-team-projects/team-project-base/wiki/Database-Naming-Convention">Database Naming Convention</a></li>
 </ul>
 
 <hr>
