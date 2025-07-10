@@ -3,9 +3,10 @@
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
 | --- | --- | --- | --- |
 | MEM_SQ | INT | PK, AUTO_INCREMENT | 회원 고유 식별자 |
-| MEM_EMAIL | VARCHAR(255) | NOT NULL, UNIQUE | 회원 이메일 |
-| MEM_PWD | VARCHAR(255) | NOT NULL | 회원 비밀번호 (암호화하여 저장) |
-| MEM_NICK | VARCHAR(50) | NOT NULL | 닉네임 |
+| MEM_EMAIL | VARCHAR(250) | NOT NULL, UNIQUE | 회원 이메일 |
+| MEM_PWD | VARCHAR(300) | NOT NULL | 회원 비밀번호 (암호화하여 저장) |
+| MEM_NICK | VARCHAR(200) | NOT NULL | 닉네임 |
+| MEM_PHONE | VARCHAR(18) | NOT NULL | 회원 전화번호 |
 | MEM_ADDR | VARCHAR(255) |  | 주소 |
 | MEM_SOCIAL | VARCHAR(50) |  | 소셜 로그인 제공자 |
 | MEM_STATUS | VARCHAR(50) | NOT NULL, DEFAULT 'ACTIVE' | 계정 상태 (ACTIVE, INACTIVE) |
