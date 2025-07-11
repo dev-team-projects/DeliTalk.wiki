@@ -19,6 +19,7 @@ type: do something
 | --- | --- |
 | feat | 새로운 기능 추가 |
 | fix | 버그 수정 | 
+| modify | 단순 수정 | 
 | docs | 문서 수정 |
 | style | 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우 |
 | design | 사용자 UI 디자인 변경 (CSS 등) |
