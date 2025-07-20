@@ -4,6 +4,7 @@
 <ul>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250702-%ED%9A%8C%EC%9D%98%EB%A1%9D">250702</a></li>
  <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250711-%ED%9A%8C%EC%9D%98%EB%A1%9D">250711</a></li>
+ <li><a href="https://github.com/dev-team-projects/team-project-base/wiki/250720-%ED%9A%8C%EC%9D%98%EB%A1%9D">250720</a></li>
 </ul>
 <hr>
 <h1>📃 Project Documents</h1>
