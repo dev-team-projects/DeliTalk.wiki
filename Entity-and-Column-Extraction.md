@@ -68,6 +68,14 @@
 | MNU_IMG_PATH_NAME  | VARCHAR(1000) | NOT NULL                   | 이미지 경로(URL) |
 | MNU_IMG_UPLOAD_AT | DATETIME     | DEFAULT SYSDATE | 업로드 일자      |
 
+## 3-2. 메뉴 사진
+|  컬럼명  |  데이터 타입  |  제약 조건  |  설명  |
+|   ---   |   -------   |    ----    |   ---  |
+| MENU_IMG_SQ | INT | PK, AUTO_INCREMENT | 메뉴 사진 식별자 |
+| MENU_NO | INT | FK, NOT NULL | 메뉴 식별자 |
+| ORIGIN_NAME | VARCHAR(255) |  | 기존 파일 이름 |
+| CHANGE_NAME | VARCHAR(255) |  | 변경 파일 이름 |
+
 ## 🗂️ 4. 주문 (orders)
 
 | 컬럼명 | 데이터 타입 | 제약 조건 | 설명 |
@@ -150,6 +158,14 @@
 | REV_IMG_PATH_NAME  | VARCHAR(1000) | NOT NULL                   | 이미지 경로(URL) |
 | REV_IMG_UPLOAD_AT | DATETIME     | DEFAULT SYSDATE | 업로드 일자      |
 
+## 10-2. 리뷰 사진
+|  컬럼명  |  데이터 타입  |  제약 조건  |  설명  |
+|   ---   |   -------   |    ----    |   ---  |
+| REVIEW_IMG_SQ | INT | PK, AUTO_INCREMENT | 리뷰 사진 식별자 |
+| REVIEW_NO | INT | FK, NOT NULL | 리뷰 식별자 |
+| ORIGIN_NAME | VARCHAR(255) |  | 기존 파일 이름 |
+| CHANGE_NAME | VARCHAR(255) |  | 변경 파일 이름 |
+
 ## 🗂️ 11. 신고 (hardships)
 | 컬럼명              | 데이터 타입       | 제약 조건                      | 설명                          |
 | ---------------- | ------------ | -------------------------- | --------------------------- |
@@ -168,6 +184,14 @@
 | REP_IMG_ORG_NAME | VARCHAR(500) | NOT NULL | 이미지 원본 이름 |
 | REP_ATT_PATH_NAME       | VARCHAR(1000) | NOT NULL                   | 첨부파일 경로(URL) |
 | REP_ATT_UPLOAD_AT | DATETIME     | DEFAULT SYSDATE | 업로드 일자       |
+
+## 11-2. 신고 첨부파일
+|  컬럼명  |  데이터 타입  |  제약 조건  |  설명  |
+|   ---   |   -------   |    ----    |   ---  |
+| REPORT_IMG_SQ | INT | PK, AUTO_INCREMENT | 신고 사진 식별자 |
+| REPORT_NO | INT | FK, NOT NULL | 신고 식별자 |
+| ORIGIN_NAME | VARCHAR(255) |  | 기존 파일 이름 |
+| CHANGE_NAME | VARCHAR(255) |  | 변경 파일 이름 |
 
 ## 🗂️ 12. 결제 (payment)
 | 컬럼명                        | 데이터 타입       | 제약 조건               | 설명                           |
