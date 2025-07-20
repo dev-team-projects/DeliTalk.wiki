@@ -135,7 +135,7 @@
 ## 🗂️ 10. 리뷰 (review)
 | 컬럼명  | 데이터 타입  | 제약 조건   | 설명 |
 | ---------------- | ------------- | -------------------------- | --------- |
-| REV_ID | INT           | PK, AUTO_INCREMENT        | 리뷰 ID     |
+| REV_ID | INT           | PK, AUTO_INCREMENT        | 리뷰 식별번호     |
 | ORD_NO          | INT           | FK, NOT NULL               | 주문 식별번호     |
 | MEM_NO          | INT           | FK, NOT NULL               | 작성자 회원 아이디 |
 | REST_NO         | INT           | FK, NOT NULL               | 음식점 아이디    |
