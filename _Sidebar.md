@@ -9,6 +9,8 @@
  <li><a href="https://github.com/dev-team-projects/DeliTalk/wiki/250723-%ED%9A%8C%EC%9D%98%EB%A1%9D">250723</a></li>
  <li><a href="https://github.com/dev-team-projects/DeliTalk/wiki/250725-%ED%9A%8C%EC%9D%98%EB%A1%9D">250725</a></li>
  <li><a href="https://github.com/dev-team-projects/DeliTalk/wiki/250729-%ED%9A%8C%EC%9D%98%EB%A1%9D">250729</a></li>
+ <li><a href="https://github.com/dev-team-projects/DeliTalk/wiki/250916-%ED%9A%8C%EC%9D%98%EB%A1%9D">250916</a></li>
+
 </ul>
 <hr>
 <h1>📃 Project Documents</h1>
